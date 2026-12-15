@@ -266,6 +266,77 @@ body {
     background: #f7f6f2;
 }
 
+.site-footer {
+    width: 100%;
+    background: #f0f0f0;
+}
+
+.footer-inner {
+    display: flex;
+    width: min(1060px, calc(100% - 48px));
+    min-height: 104px;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.footer-legal,
+.footer-social,
+.social-links {
+    display: flex;
+    align-items: center;
+}
+
+.footer-legal {
+    flex-wrap: wrap;
+    gap: 12px 28px;
+}
+
+.footer-legal a,
+.footer-social p {
+    color: #5b5953;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.footer-legal a:hover,
+.footer-legal a:focus-visible {
+    color: #24231f;
+    text-decoration: underline;
+}
+
+.footer-social {
+    gap: 20px;
+}
+
+.footer-social p {
+    margin: 0;
+}
+
+.social-links {
+    gap: 14px;
+}
+
+.social-links a {
+    display: grid;
+    width: 24px;
+    height: 24px;
+    place-items: center;
+    color: #393832;
+}
+
+.social-links a:hover,
+.social-links a:focus-visible {
+    color: #9c6847;
+}
+
+.social-links svg {
+    display: block;
+    width: 20px;
+    height: 20px;
+}
+
 @media (max-width: 700px) {
     .site-header {
         width: min(100% - 36px, 1060px);
@@ -345,5 +416,23 @@ body {
 
     .more-recipes-link {
         margin: 44px auto 64px;
+    }
+
+    .footer-inner {
+        width: min(100% - 36px, 1060px);
+        min-height: 0;
+        padding: 28px 0;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .footer-legal {
+        justify-content: center;
+        gap: 14px 22px;
+    }
+
+    .footer-social {
+        flex-direction: column;
+        gap: 12px;
     }
 }
