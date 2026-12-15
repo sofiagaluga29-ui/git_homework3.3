@@ -239,6 +239,33 @@ body {
     border: 0;
 }
 
+.more-recipes {
+    padding: 0 24px;
+}
+
+.more-recipes .recipe-grid {
+    margin-bottom: 0;
+}
+
+.more-recipes-link {
+    display: block;
+    width: fit-content;
+    margin: 60px auto 96px;
+    padding: 14px 32px;
+    border: 1px solid #b8b6b0;
+    background: transparent;
+    color: #393832;
+    font-size: 14px;
+    text-decoration: none;
+    transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+.more-recipes-link:hover,
+.more-recipes-link:focus-visible {
+    border-color: #24231f;
+    background: #f7f6f2;
+}
+
 @media (max-width: 700px) {
     .site-header {
         width: min(100% - 36px, 1060px);
@@ -310,5 +337,13 @@ body {
 
     .subscribe-content h2 {
         margin-bottom: 26px;
+    }
+
+    .more-recipes {
+        padding: 0 18px;
+    }
+
+    .more-recipes-link {
+        margin: 44px auto 64px;
     }
 }
