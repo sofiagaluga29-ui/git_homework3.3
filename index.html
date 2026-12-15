@@ -85,5 +85,26 @@
             </article>
         </section>
     </main>
+    <section class="subscribe" aria-labelledby="subscribe-title">
+        <div class="subscribe-content">
+            <h2 id="subscribe-title">Підпишіться на свіжі рецепти!</h2>
+            <form class="subscribe-form" action="#" method="get">
+                <label class="visually-hidden" for="subscriber-email">Введіть ваш email</label>
+                <input
+                    id="subscriber-email"
+                    name="email"
+                    type="email"
+                    placeholder="Введіть ваш email"
+                    autocomplete="email"
+                    required
+                >
+                <button type="submit" aria-label="Підписатися">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                        <path d="M4 12h15M13 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </section>
 </body>
 </html>
